@@ -1,0 +1,51 @@
+﻿# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Windows temporary files
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Raw and processed datasets
+data/bronze/*
+!data/bronze/.gitkeep
+
+data/silver/*
+!data/silver/.gitkeep
+
+data/gold/*
+!data/gold/.gitkeep
+
+# Spark and Hadoop temporary files
+spark-warehouse/
+metastore_db/
+derby.log/
+*.crc
+
+# Power BI temporary files
+*.pbix.autosave
+*.pbit.autosave
+
+# Temporary and backup files
+~$*
+*.bak
