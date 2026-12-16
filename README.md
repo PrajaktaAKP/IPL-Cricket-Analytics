@@ -99,6 +99,8 @@ The project uses 1,243 IPL JSON match files from Cricsheet.
 
 ## Power BI Dashboard
 
+![IPL Cricket Analytics Dashboard](reports/IPL_Dashboard_Screenshot.png)
+
 The dashboard includes the following KPI cards:
 
 - Total Matches
